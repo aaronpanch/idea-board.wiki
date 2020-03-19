@@ -104,3 +104,4 @@ I suggest we get things running in the playground next, so let's do that.  It's 
       }
       ```
     </details>
+4. Expose the `title` field
