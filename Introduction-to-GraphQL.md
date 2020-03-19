@@ -92,7 +92,7 @@ You should see the following response on the right:
 }
 ```
 
-Magic!  Actually, no—in this case, our mutation allows for an _argument_ (p.s. queries can too!).  An argument allows us to accept data to perform our mutation (or query).
+Magic!  Actually no—in this case, our mutation allows for an _argument_ (p.s. queries can too!).  An argument allows us to accept data to perform our mutation (or query).
 
 Let's get back to code. Navigate to the file [app/graphql/idea_board_graphql/mutation_type.rb](https://github.com/aaronpanch/idea-board/blob/start-here/app/graphql/idea_board_graphql/mutation_type.rb)
 
