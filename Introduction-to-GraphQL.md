@@ -27,4 +27,23 @@ You should see the following response on the right:
 }
 ```
 
-If so, 🎉!
+If so, 🎉 and celebrate! Ok, so now let's recap what happened.
+
+1. The `query` keyword told GraphQL that this is, unsurprisingly, a query.  But, it's more than that—because our queries are "graphs", this is the entry point, and actually refers to a _type_ in GQL, the `query_type` in our repo. So, we're actually asking for "data" and the data we want is of "Query Type".
+2. The `Ping` (note capitalization) is just a name we assign to this query.  It's optional.
+3. The `{ ping }` is us "asking" for the _field_ `ping` on the root Query Type.
+
+So how does GQL know to say "pong" in response? Through **resolvers**.
+
+Navigate to the file [app/graphql/idea_board_graphql/query_type.rb](https://github.com/aaronpanch/idea-board/blob/start-here/app/graphql/idea_board_graphql/query_type.rb)
+
+This is the code that defines our root Query Type.  Lets unpack this:
+
+1. The `field` keyword defines a field (that we just requested).  We're defining `ping` as some data a user can request on the root query type.
+2. We specify that it will be of data type `GraphQL::Types::String` (a scalar)
+3. We say it will always have data
+4. There's a short description for documentation
+
+So, back to our question: So how does GQL know to say "pong" in response?  We said it does so with a **resolver**.  And yes, you guessed it, that method defined (by the same name as the field) is the resolver!
+
+The purpose of a resolver is to tell GraphQL how to "resolve" or get the data needed to "fill in" the field.  In this case, we're returning a simple string, but this could be more involved and fetch items from a DB etc.
