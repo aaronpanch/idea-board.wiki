@@ -3,7 +3,7 @@ Welcome! In this wiki we'll offer some instructions and guidance as we build our
 The purpose of this workshop is to introduce participants to the GraphQL-Ruby and Apollo frameworks. A simple idea board example application has been started to provide a sandbox for end-to-end development practice. We will discuss common usage and best practices where applicable.
 
 ## Getting Help
-If you find yourself behind, no worries! We ask that we keep our questions public-facing in the #dev-graphql-workshop Slack channel or out loud (which may be a little weird remotely but that's ok!) so that everyone has access to the answer. No question is too small. There are also docs!
+If you find yourself behind, no worries! We ask that we keep our questions public-facing in the #dev-graphql-workshop Slack channel or out loud (which may be a little weird remotely but that's ok!) so that everyone has access to the answer. We will answer in threads as quickly as we can. No question is too small. There are also docs!
 - [Apollo Docs](https://www.apollographql.com/docs/react/)
 - [GraphQL-Ruby](https://graphql-ruby.org/getting_started.html)
 
