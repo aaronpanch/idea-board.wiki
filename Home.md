@@ -15,6 +15,7 @@ If you find yourself behind, no worries! We ask that we keep our questions publi
 ### Structure
 - Idea-board is a Rails application with a React/Apollo client.
 - The rails controllers, models, and public views are provided and can be found in the `app` directory.
+    <img src="https://github.com/aaronpanch/idea-board/blob/master/public/models.png" width="300" alt="Model Diagram">
 - Client code can be found in `app/javascript` and the code that we're most interested in lives in `app/javascript/idea_board`.
 - The React components for the UI have also been provided, and the task for the student is to fill the data gap between the models responsible for persisting data and the client-side views.
 
