@@ -21,4 +21,39 @@ The block of code below iterates over the sample ideas and sends their informati
 
 Our job is to use an Apollo hook to populate this ideas list. For this, we will use the `useQuery` react hook provided by Apollo. But first, we need to define our queries so that the hook knows _how_ to ask for the list.
 
+Create a file called `Ideas.graphql` in the `components` directory. We'll use this file to define our queries. Looking at the `IdeaCard` component, we can see that the properties it expects to see are `id, title, body, votes, voted, author`, these properties will map directly to our idea list query.
 
+in Ideas.graphql, add:
+```javascript
+query Ideas {
+  ideas {
+    id
+    title
+    body
+    author
+    votes
+    voted
+  }
+}
+```
+
+Look familiar? That's right, it's exactly the same as the queries we ran in Playground to display the data.
+
+Now back in the `IdeaIndex` component, we import our hook with:
+```javascript
+import { useQuery } from "@apollo/react-hooks";
+```
+
+And the query:
+import { Ideas } from "./Ideas.graphql";
+
+This allows us to populate our data with:
+```javascript
+const { data, loading } = useQuery(Ideas);
+```
+
+Where data is the eventual response from the server, and loading is set to true while the data loads. So simple right!
+
+Now we can guard our view with the `loading` variable, and assign our idea list to the data we retrieved!
+
+On your own, attempt to use the `useMutation` add voting to the `IdeaCard` component.
