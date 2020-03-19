@@ -45,7 +45,9 @@ import { useQuery } from "@apollo/react-hooks";
 ```
 
 - And the query:
-import { Ideas } from "./Ideas.graphql";
+```javascript
+import { Ideas } from "./Ideas.graphql"
+```
 
 - This allows us to populate our data with:
 ```javascript
