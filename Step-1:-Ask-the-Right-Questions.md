@@ -14,4 +14,4 @@ With the above stories,
 - What type(s) will we need?
 - What are some queries we'll need? Mutations?
 
-Take some to note the things we'd like to make before continuing to the [next step](https://github.com/aaronpanch/idea-board/wiki/Step-2:-Your-First-Type).  We're sort of tackle the first user story together.
+Take some to note the things we'd like to make before continuing to the [next step](https://github.com/aaronpanch/idea-board/wiki/Step-2:-Your-First-Type).  Let's tackle the first user story first!
