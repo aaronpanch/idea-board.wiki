@@ -26,4 +26,5 @@ If you find yourself behind, no worries! We ask that we keep our questions publi
 - Validate that the server is responding correctly by testing the `ping` endpoint. Simply add `{ ping }` to the query
   window and press play. The server should respond with "pong" data.
 - Pause here and we'll go over some of the project specifics.
-- [Move on to Step 1!](https://github.com/aaronpanch/idea-board/wiki/Step-1:-Ask-the-Right-Questions)
+- [Move on to the GraphQL Introduction!](https://github.com/aaronpanch/idea-board/wiki/Introduction-to-GraphQL)
+
