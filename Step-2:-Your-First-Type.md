@@ -81,9 +81,16 @@ I suggest we get things running in the playground next, so let's do that.  It's 
       See this link for documentation advice: https://graphql-ruby.org/fields/introduction.html#field-return-type
     </details>
     <details>
-      <summary>Expand for the answer</summary>
+      <summary>Expand for a partial answer</summary>
 
       `[Types::Idea]`
+    </details>
+    <details>
+      <summary>Expand for the full answer (please try first!)</summary>
+
+      ```ruby
+      field :ideas, [Types::Idea], null: false
+      ```
     </details>
 3. Give it a go in the playground!
     <details>
