@@ -92,11 +92,11 @@ You should see the following response on the right:
 }
 ```
 
-Magic!  Actually, not.  In this case, our mutation allows for an _argument_ (PS Queries can too!).  An argument allows us to accept data to perform our mutation (or query).
+Magic!  Actually, no—in this case, our mutation allows for an _argument_ (p.s. queries can too!).  An argument allows us to accept data to perform our mutation (or query).
 
 Let's get back to code. Navigate to the file [app/graphql/idea_board_graphql/mutation_type.rb](https://github.com/aaronpanch/idea-board/blob/start-here/app/graphql/idea_board_graphql/mutation_type.rb)
 
-Notice
+Notice:
 
 1. Our field now has an argument keyword!  We're accepting a named argument `pong` which will serve as a response.
 2. It needs to be a string (GQL _will_ check this)
