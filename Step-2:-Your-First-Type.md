@@ -66,6 +66,34 @@ end
 
 Why? Well, we're relying on the notion of **default** resolvers.  So, when GQL is resolving a `Types::Idea` it will call the method of the same name as the field on the underlying `object`, so we're done!
 
+## Wiring it all up
 I suggest we get things running in the playground next, so let's do that.  It's up to you to:
 
-1. Expose a query to allow users to ask for all ideas.
+1. Expose a query to allow users to ask for all ideas.  Remember our ping/pong example?
+    <details>
+      <summary>Expand for a hint</summary>
+      Add a field called `ideas` on the root query type.
+    </details>
+2. We need to tell GraphQL that the returned type for the query is our newly defined custom type _as a list_.
+    <details>
+      <summary>Expand for a hint</summary>
+
+      See this link for documentation advice: https://graphql-ruby.org/fields/introduction.html#field-return-type
+    </details>
+    <details>
+      <summary>Expand for the answer</summary>
+
+      `[Types::Idea]`
+    </details>
+3. Give it a go in the playground!
+    <details>
+      <summary>Expand for how to query</summary>
+
+      ```gql
+      query Ideas {
+        ideas {
+          id
+        }
+      }
+      ```
+    </details>
