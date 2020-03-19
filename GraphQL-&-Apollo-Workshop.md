@@ -5,4 +5,4 @@ Welcome! In this wiki we'll offer some instructions and guidance as we build our
 ## Table of Contents:
 
 - [Instructions](https://github.com/aaronpanch/idea-board/wiki/Workshop-Instructions)
-- [GraphQL Intro]() 
+- [GraphQL Intro](https://github.com/aaronpanch/idea-board/wiki/Introduction-to-GraphQL) 
