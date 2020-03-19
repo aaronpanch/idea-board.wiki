@@ -65,3 +65,7 @@ end
 ```
 
 Why? Well, we're relying on the notion of **default** resolvers.  So, when GQL is resolving a `Types::Idea` it will call the method of the same name as the field on the underlying `object`, so we're done!
+
+I suggest we get things running in the playground next, so let's do that.  It's up to you to:
+
+1. Expose a query to allow users to ask for all ideas.
