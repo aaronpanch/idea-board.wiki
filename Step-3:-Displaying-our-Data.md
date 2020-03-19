@@ -28,6 +28,7 @@ in Ideas.graphql, add:
 query Ideas {
   ideas {
     id
+    title
   }
 }
 ```
