@@ -37,7 +37,7 @@ query Ideas {
 }
 ```
 
-Look familiar? That's right, it's exactly the same as the queries we ran in Playground to display the data.
+Look familiar? That's right, it's exactly the same as the queries we ran in Playground to display the data. It's also worth noting that the shape we ask for defines the shape we receive, so in other components that may not need this much information, we can adjust our query.
 
 Now back in the `IdeaIndex` component, we import our hook with:
 ```javascript
