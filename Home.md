@@ -29,6 +29,5 @@ If you find yourself behind, no worries! We ask that we keep our questions publi
 - [Move on to Step 1!](https://github.com/aaronpanch/idea-board/wiki/Step-1:-Ask-the-Right-Questions)
 
 ## Table of Contents:
-- [Instructions](https://github.com/aaronpanch/idea-board/wiki/Workshop-Instructions)
 - [GraphQL Intro](https://github.com/aaronpanch/idea-board/wiki/Introduction-to-GraphQL) 
 - [Step 1](https://github.com/aaronpanch/idea-board/wiki/Step-1:-Ask-the-Right-Questions) 
