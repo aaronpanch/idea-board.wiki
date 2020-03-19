@@ -27,7 +27,3 @@ https://feedback.userreport.com/93fd3795-a01c-49d1-b598-2247c441a35d/#ideas/rece
 - Validate that the server is responding correctly by testing the `ping` endpoint. Simply add `{ ping }` to the query
   window and press play. The server should respond with "pong" data.
 - Pause here and we'll go over some of the project specifics.
-
-## Listing Ideas
-## Adding Ideas
-## Voting
