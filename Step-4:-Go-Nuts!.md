@@ -1,0 +1,1 @@
+Now that we have data loading and we've gone through how to mutate it, the sky is the limit! You can pull the master branch to see how the rest of the app looks all fleshed out, and feel free to branch off of it to play more!
