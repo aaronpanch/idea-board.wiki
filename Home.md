@@ -20,11 +20,7 @@ If you find yourself behind, no worries! We ask that we keep our questions publi
 
 ## Getting started
 - Follow the README instructions for setting up the project.
-- Check that the app is available at `localhost:3000`. You should see a login button, an Add Idea button, and the message
-  "There aren't any ideas yet!". We'll be fixing that soon!
-- Open Playground, an API testing app for querying the GraphQL endpoints, at `localhost:3000/playground`.
-- Validate that the server is responding correctly by testing the `ping` endpoint. Simply add `{ ping }` to the query
-  window and press play. The server should respond with "pong" data.
+- Check that the app is available at `localhost:3000`. You should see a login button, an Add Idea button, and the message "There aren't any ideas yet!". We'll be fixing that soon!
 - Pause here and we'll go over some of the project specifics.
 - [Move on to the GraphQL Introduction!](https://github.com/aaronpanch/idea-board/wiki/Introduction-to-GraphQL)
 
