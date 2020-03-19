@@ -28,11 +28,6 @@ in Ideas.graphql, add:
 query Ideas {
   ideas {
     id
-    title
-    body
-    author
-    votes
-    voted
   }
 }
 ```
